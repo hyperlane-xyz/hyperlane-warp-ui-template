@@ -131,7 +131,7 @@ function requestedAmounts() {
 }
 
 function renderUseQuote(initialValues: TransferFormValues) {
-  const queryClient = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+  const queryClient = new QueryClient();
   const wrapper = ({ children }: { children: ReactNode }) => (
     <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
   );
@@ -186,6 +186,9 @@ describe('useQuote commitment salt', () => {
     quoteMock.mockImplementationOnce(() => pendingQuote.promise);
 
     act(() => result.current.markSendSubmitted());
+
+    const dataRightAfterSubmit = result.current.data;
+    expect(dataRightAfterSubmit).toBeUndefined();
     await waitFor(() => expect(requestedSalts()).toHaveLength(2));
 
     const [saltBeforeSubmit, saltAfterSubmit] = requestedSalts();

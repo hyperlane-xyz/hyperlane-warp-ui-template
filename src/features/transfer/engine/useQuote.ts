@@ -55,6 +55,7 @@ interface QuoteQueryKeyParams {
   sender?: string;
   recipient?: string;
   slippageBps?: number;
+  commitmentSalt?: Hex;
 }
 
 export function quoteQueryKey(params: QuoteQueryKeyParams) {
@@ -68,6 +69,7 @@ export function quoteQueryKey(params: QuoteQueryKeyParams) {
     params.sender ?? null,
     params.recipient ?? null,
     params.slippageBps ?? null,
+    params.commitmentSalt ?? null,
   ] as const;
 }
 
@@ -144,6 +146,10 @@ interface UseQuoteArgs {
 
 export function useQuote({ values, sender, senderPubKey, pause }: UseQuoteArgs) {
   const [now, setNow] = useState(() => Date.now());
+  const [submittedSendCount, setSubmittedSendCount] = useState(0);
+  const markSendSubmitted = useCallback(() => {
+    setSubmittedSendCount((count) => count + 1);
+  }, []);
   const queryClient = useQueryClient();
   const maxQuoteIntentRef = useRef<MaxQuoteIntent | null>(null);
   const chainMetadata = useStore((state) => state.chainMetadata);
@@ -195,12 +201,14 @@ export function useQuote({ values, sender, senderPubKey, pause }: UseQuoteArgs) 
     }
   }, [srcTokenInfo, values.amount]);
 
-  // Salt is stable per transfer intent. Quote auto-refreshes share the same
-  // salt; intent changes mint a fresh one.
+  // One salt per send: submitting a send or changing a chain or token draws a
+  // fresh one; quote refreshes, max quotes and other edits before that reuse
+  // it. Quotes are cached per salt, so a quote built with an earlier salt is
+  // never reused.
   const commitmentSalt = useMemo(
     () => randomBytes32(),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [values.srcChain, values.dstChain, values.srcToken, values.dstToken],
+    [values.srcChain, values.dstChain, values.srcToken, values.dstToken, submittedSendCount],
   );
 
   const maxQuoteRequestReady = isMaxQuoteRequestReady(values, engineSender);
@@ -324,6 +332,7 @@ export function useQuote({ values, sender, senderPubKey, pause }: UseQuoteArgs) 
       sender: engineSender,
       recipient: engineRecipient,
       slippageBps: values.slippageBps,
+      commitmentSalt,
     }),
     queryFn: async ({ signal }) => {
       if (activeMaxQuoteIntent && maxQuoteIntentRef.current === activeMaxQuoteIntent) {
@@ -459,6 +468,7 @@ export function useQuote({ values, sender, senderPubKey, pause }: UseQuoteArgs) 
     maxQuoteError,
     maxQuoteUnavailableReason,
     sourceTokenDecimals: srcTokenInfo?.decimals,
+    markSendSubmitted,
   };
 }
 

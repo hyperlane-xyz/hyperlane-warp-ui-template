@@ -1,5 +1,6 @@
 import { ProtocolType } from '@hyperlane-xyz/utils';
 import { QueryClient } from '@tanstack/react-query';
+import type { Hex } from 'viem';
 import { describe, expect, test, vi } from 'vitest';
 
 import type { MaxQuoteResponse, RouteResponse } from '../../api/types';
@@ -87,6 +88,57 @@ describe('cacheMaxQuote', () => {
       }),
     ).resolves.toEqual({ response, registryWarpRoutes: {} });
     expect(queryFn).not.toHaveBeenCalled();
+  });
+});
+
+describe('commitment salt', () => {
+  const saltA: Hex = `0x${'aa'.repeat(32)}`;
+  const saltB: Hex = `0x${'bb'.repeat(32)}`;
+
+  test('gives each salt its own quote cache key', () => {
+    const params = {
+      srcChain: 1,
+      dstChain: 2,
+      srcToken: '0xToken',
+      dstToken: '0xToken',
+      amount: 1n,
+      sender: '0xSender',
+      recipient: '0xRecipient',
+      slippageBps: 100,
+    };
+    const keyWithSaltA = quoteQueryKey({ ...params, commitmentSalt: saltA });
+    const keyWithSaltB = quoteQueryKey({ ...params, commitmentSalt: saltB });
+
+    expect(keyWithSaltB).not.toEqual(keyWithSaltA);
+  });
+
+  test('seeds a max quote only under the salt it was requested with', () => {
+    const queryClient = new QueryClient();
+    const params = {
+      srcChain: 1,
+      dstChain: 2,
+      srcToken: '0xToken',
+      dstToken: '0xToken',
+      sender: '0xSender',
+      recipient: '0xRecipient',
+      slippageBps: 100,
+    };
+    const response: MaxQuoteResponse = {
+      amount: '900',
+      routes: [],
+      expiresAt: Math.floor(Date.now() / 1000) + 30,
+    };
+    cacheMaxQuote(queryClient, { ...params, commitmentSalt: saltA }, response, {});
+
+    const seededUnderSaltA = queryClient.getQueryData(
+      quoteQueryKey({ ...params, amount: 900n, commitmentSalt: saltA }),
+    );
+    const seededUnderSaltB = queryClient.getQueryData(
+      quoteQueryKey({ ...params, amount: 900n, commitmentSalt: saltB }),
+    );
+
+    expect(seededUnderSaltA).toEqual({ response, registryWarpRoutes: {} });
+    expect(seededUnderSaltB).toBeUndefined();
   });
 });
 

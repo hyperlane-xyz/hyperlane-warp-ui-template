@@ -192,15 +192,6 @@ importers:
         version: 26.2.0
       '@hyperlane-xyz/sdk':
         specifier: 45.1.0
-<<<<<<< HEAD
-        version: 45.1.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@5.0.10))(@types/sinon-chai@4.0.0)(@vercel/functions@3.9.5(@aws-sdk/credential-provider-web-identity@3.972.76)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@5.0.10)))(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/utils':
-        specifier: 45.1.0
-        version: 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/widgets':
-        specifier: 45.1.0
-        version: 45.1.0(89d32d12bc2601f6494557b230bcae74)
-=======
         version: 45.1.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@6.0.6))(@types/sinon-chai@4.0.0)(@vercel/functions@3.9.5(@aws-sdk/credential-provider-web-identity@3.972.76)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6)))(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/utils':
         specifier: 45.1.0
@@ -208,7 +199,6 @@ importers:
       '@hyperlane-xyz/widgets':
         specifier: 45.1.0
         version: 45.1.0(dab9a80b7d05abea5fa6895f9e84290a)
->>>>>>> origin/main
       '@interchain-ui/react':
         specifier: ^1.26.3
         version: 1.26.3(@types/react@19.2.18)(babel-plugin-macros@3.1.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -9901,13 +9891,10 @@ packages:
   undici-types@8.12.3:
     resolution: {integrity: sha512-EXE4ydL3S76dFb27UFjNVZHTyv/TLdATj/KUe29ptdcg6qXL48J2tZ3126E5kICj5jn781OR+XlVH1N6Mz8jbA==}
 
-<<<<<<< HEAD
-=======
   undici@8.14.1:
     resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
->>>>>>> origin/main
   unidragger@3.0.1:
     resolution: {integrity: sha512-RngbGSwBFmqGBWjkaH+yB677uzR95blSQyxq6hYbrQCejH3Mx1nm8DVOuh3M9k2fQyTstWUG5qlgCnNqV/9jVw==}
 
@@ -12497,17 +12484,10 @@ snapshots:
     dependencies:
       '@hpke/common': 1.10.1
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/aleo-sdk@45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@hyperlane-xyz/aleo-sdk@45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
       '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       '@provablehq/sdk': 0.12.0(patch_hash=9bf7a1db59e1f9cdd8f27a226f31bf0d6ff0ed5429981d98211f1fd83f6672ab)
       bignumber.js: 9.3.1
       unzipper: 0.12.5
@@ -12519,38 +12499,22 @@ snapshots:
       - typescript
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/core@12.2.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@5.0.10))(@types/sinon-chai@4.0.0)':
-=======
   '@hyperlane-xyz/core@12.2.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@6.0.6))(@types/sinon-chai@4.0.0)':
->>>>>>> origin/main
     dependencies:
       '@ethersproject/abi': 5.8.0
       '@ethersproject/providers': 5.8.0(bufferutil@4.1.0)(utf-8-validate@6.0.6)
       '@types/sinon-chai': 4.0.0
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/cosmos-sdk@45.1.0(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
   '@hyperlane-xyz/cosmos-sdk@45.1.0(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@6.0.6)':
->>>>>>> origin/main
     dependencies:
       '@cosmjs/amino': 0.32.4
       '@cosmjs/math': 0.32.4
       '@cosmjs/proto-signing': 0.32.4
-<<<<<<< HEAD
-      '@cosmjs/stargate': 0.32.4(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@cosmjs/tendermint-rpc': 0.32.4(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/cosmos-types': 45.1.0
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
       '@cosmjs/stargate': 0.32.4(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@6.0.6)
       '@cosmjs/tendermint-rpc': 0.32.4(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/cosmos-types': 45.1.0
       '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
     transitivePeerDependencies:
       - '@google-cloud/pino-logging-gcp-config'
       - bufferutil
@@ -12566,18 +12530,6 @@ snapshots:
       long: 5.3.2
       protobufjs: 7.6.5
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/deploy-sdk@11.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@hyperlane-xyz/aleo-sdk': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/cosmos-sdk': 45.1.0(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/radix-sdk': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/sealevel-sdk': 45.1.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/starknet-sdk': 30.0.5(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/tron-sdk': 26.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@hyperlane-xyz/deploy-sdk@11.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
       '@hyperlane-xyz/aleo-sdk': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
@@ -12588,7 +12540,6 @@ snapshots:
       '@hyperlane-xyz/starknet-sdk': 30.0.5(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/tron-sdk': 26.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       zod: 4.5.4
     transitivePeerDependencies:
       - '@google-cloud/pino-logging-gcp-config'
@@ -12603,17 +12554,10 @@ snapshots:
       - typescript
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/forking-sdk@10.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@hyperlane-xyz/forking-sdk@10.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
       '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
     transitivePeerDependencies:
       - '@google-cloud/pino-logging-gcp-config'
       - bufferutil
@@ -12622,15 +12566,9 @@ snapshots:
       - typescript
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/provider-sdk@11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@hyperlane-xyz/provider-sdk@11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       pino: 8.21.0
       zod: 4.5.4
     transitivePeerDependencies:
@@ -12641,17 +12579,10 @@ snapshots:
       - typescript
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/radix-sdk@45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@hyperlane-xyz/radix-sdk@45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
       '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       '@radixdlt/babylon-core-api-sdk': 1.3.0
       '@radixdlt/babylon-gateway-api-sdk': 1.10.1
       '@radixdlt/radix-engine-toolkit': 1.0.6
@@ -12674,16 +12605,6 @@ snapshots:
       zod: 4.5.4
 
   '@hyperlane-xyz/registry@26.2.0':
-<<<<<<< HEAD
-    dependencies:
-      jszip: 3.10.1
-      pino: 8.21.0
-      yaml: 2.9.0
-      zod: 4.5.4
-
-  '@hyperlane-xyz/sdk@45.1.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@5.0.10))(@types/sinon-chai@4.0.0)(@vercel/functions@3.9.5(@aws-sdk/credential-provider-web-identity@3.972.76)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@5.0.10)))(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
->>>>>>> origin/main
     dependencies:
       jszip: 3.10.1
       pino: 8.21.0
@@ -12704,19 +12625,6 @@ snapshots:
       '@cosmjs/stargate': 0.32.4(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@6.0.6)
       '@cosmjs/tendermint-rpc': 0.32.4(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@6.0.6)
       '@ethersproject/abi': 5.8.0
-<<<<<<< HEAD
-      '@hyperlane-xyz/aleo-sdk': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/core': 12.2.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@5.0.10))(@types/sinon-chai@4.0.0)
-      '@hyperlane-xyz/cosmos-sdk': 45.1.0(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/deploy-sdk': 11.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/radix-sdk': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/starknet-core': 45.1.0
-      '@hyperlane-xyz/tron-sdk': 26.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@safe-global/api-kit': 4.2.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)(zod@4.5.4)
-      '@safe-global/protocol-kit': 7.2.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)(zod@4.5.4)
-=======
       '@hyperlane-xyz/aleo-sdk': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/core': 12.2.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@6.0.6))(@types/sinon-chai@4.0.0)
       '@hyperlane-xyz/cosmos-sdk': 45.1.0(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@6.0.6)
@@ -12728,7 +12636,6 @@ snapshots:
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@safe-global/api-kit': 4.2.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)(zod@4.5.4)
       '@safe-global/protocol-kit': 7.2.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)(zod@4.5.4)
->>>>>>> origin/main
       '@safe-global/safe-deployments': 1.37.60
       '@safe-global/types-kit': 3.1.0(typescript@7.0.2)(zod@4.5.4)
       '@solana/spl-token': 0.4.15(@solana/web3.js@1.98.4(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6))(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)
@@ -12744,11 +12651,7 @@ snapshots:
       cross-fetch: 3.2.0
       ethers: 5.8.0(bufferutil@4.1.0)(utf-8-validate@6.0.6)
       pino: 8.21.0
-<<<<<<< HEAD
-      seismic-viem: 4.0.0(viem@2.55.19(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)(zod@4.5.4))
-=======
       seismic-viem: 4.0.0(viem@2.55.19(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)(zod@4.5.4))
->>>>>>> origin/main
       starknet: 8.9.2
       viem: 2.55.19(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)(zod@4.5.4)
       zksync-ethers: 5.11.2(ethers@5.8.0(bufferutil@4.1.0)(utf-8-validate@6.0.6))
@@ -12788,20 +12691,6 @@ snapshots:
       - uploadthing
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/sealevel-sdk@45.1.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@hyperlane-xyz/forking-sdk': 10.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@noble/curves': 1.9.7
-      '@noble/hashes': 1.8.0
-      '@solana-program/address-lookup-table': 0.14.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10))
-      '@solana-program/loader-v3': 0.6.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10))
-      '@solana-program/system': 0.14.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10))
-      '@solana/errors': 8.5.0(typescript@7.0.2)
-      '@solana/kit': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@hyperlane-xyz/sealevel-sdk@45.1.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
       '@hyperlane-xyz/forking-sdk': 10.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
@@ -12814,7 +12703,6 @@ snapshots:
       '@solana-program/system': 0.14.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6))
       '@solana/errors': 8.5.0(typescript@7.0.2)
       '@solana/kit': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       compare-versions: 6.1.1
       zod: 4.5.4
     transitivePeerDependencies:
@@ -12830,19 +12718,11 @@ snapshots:
     dependencies:
       starknet: 8.9.2
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/starknet-sdk@30.0.5(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/starknet-core': 45.1.0
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@hyperlane-xyz/starknet-sdk@30.0.5(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
       '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/starknet-core': 45.1.0
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       starknet: 8.9.2
     transitivePeerDependencies:
       - '@google-cloud/pino-logging-gcp-config'
@@ -12852,16 +12732,6 @@ snapshots:
       - typescript
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/tron-sdk@26.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@ethersproject/abi': 5.8.0
-      '@ethersproject/providers': 5.8.0(bufferutil@4.1.0)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/core': 12.2.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@5.0.10))(@types/sinon-chai@4.0.0)
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/registry': 26.1.0
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@hyperlane-xyz/tron-sdk@26.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
       '@ethersproject/abi': 5.8.0
@@ -12870,7 +12740,6 @@ snapshots:
       '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/registry': 26.1.0
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       bignumber.js: 9.3.1
       ethers: 5.8.0(bufferutil@4.1.0)(utf-8-validate@6.0.6)
       tronweb: 6.5.0(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@6.0.6)
@@ -12885,11 +12754,7 @@ snapshots:
       - typescript
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/utils@45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
   '@hyperlane-xyz/utils@45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)':
->>>>>>> origin/main
     dependencies:
       '@cosmjs/encoding': 0.32.4
       '@ethersproject/bytes': 5.8.0
@@ -12909,25 +12774,12 @@ snapshots:
       - typescript
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@hyperlane-xyz/widgets@45.1.0(89d32d12bc2601f6494557b230bcae74)':
-=======
   '@hyperlane-xyz/widgets@45.1.0(dab9a80b7d05abea5fa6895f9e84290a)':
->>>>>>> origin/main
     dependencies:
       '@chain-registry/types': 0.50.410
       '@cosmjs/stargate': 0.32.4(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@6.0.6)
       '@cosmos-kit/react': 2.24.1(@cosmjs/amino@0.32.4)(@cosmjs/proto-signing@0.32.4)(@interchain-ui/react@1.26.3(@types/react@19.2.18)(babel-plugin-macros@3.1.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@types/react-dom@19.2.5(@types/react@19.2.18))(@types/react@19.2.18)(@vercel/functions@3.9.5(@aws-sdk/credential-provider-web-identity@3.972.76)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6)))(bufferutil@4.1.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(supports-color@8.1.1)(utf-8-validate@6.0.6)
       '@headlessui/react': 2.2.10(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
-<<<<<<< HEAD
-      '@hyperlane-xyz/aleo-sdk': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/cosmos-sdk': 45.1.0(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/radix-sdk': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/sdk': 45.1.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@5.0.10))(@types/sinon-chai@4.0.0)(@vercel/functions@3.9.5(@aws-sdk/credential-provider-web-identity@3.972.76)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@5.0.10)))(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/tron-sdk': 26.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@5.0.10)
-      '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
       '@hyperlane-xyz/aleo-sdk': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/cosmos-sdk': 45.1.0(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/provider-sdk': 11.0.2(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
@@ -12935,7 +12787,6 @@ snapshots:
       '@hyperlane-xyz/sdk': 45.1.0(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0(bufferutil@4.1.0)(utf-8-validate@6.0.6))(@types/sinon-chai@4.0.0)(@vercel/functions@3.9.5(@aws-sdk/credential-provider-web-identity@3.972.76)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6)))(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/tron-sdk': 26.0.2(@types/sinon-chai@4.0.0)(bufferutil@4.1.0)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)(utf-8-validate@6.0.6)
       '@hyperlane-xyz/utils': 45.1.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       '@interchain-ui/react': 1.26.3(@types/react@19.2.18)(babel-plugin-macros@3.1.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@provablehq/aleo-types': 1.0.0
       '@provablehq/aleo-wallet-adaptor-react': 1.0.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -15841,29 +15692,17 @@ snapshots:
       - typescript
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@solana-program/address-lookup-table@0.14.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10))':
-    dependencies:
-      '@solana/kit': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@solana-program/address-lookup-table@0.14.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6))':
     dependencies:
       '@solana/kit': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
 
   '@solana-program/compute-budget@0.8.0(@solana/kit@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6)))':
     dependencies:
       '@solana/kit': 2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6))
 
-<<<<<<< HEAD
-  '@solana-program/loader-v3@0.6.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10))':
-    dependencies:
-      '@solana/kit': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@solana-program/loader-v3@0.6.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6))':
     dependencies:
       '@solana/kit': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
 
   '@solana-program/stake@0.2.1(@solana/kit@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6)))':
     dependencies:
@@ -15873,15 +15712,9 @@ snapshots:
     dependencies:
       '@solana/kit': 5.5.1(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)
 
-<<<<<<< HEAD
-  '@solana-program/system@0.14.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10))':
-    dependencies:
-      '@solana/kit': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
   '@solana-program/system@0.14.1(@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6))':
     dependencies:
       '@solana/kit': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
 
   '@solana-program/system@0.7.0(@solana/kit@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6)))':
     dependencies:
@@ -16021,11 +15854,7 @@ snapshots:
     optionalDependencies:
       typescript: 7.0.2
 
-<<<<<<< HEAD
-  '@solana/buffer-layout-utils@0.3.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
   '@solana/buffer-layout-utils@0.3.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)':
->>>>>>> origin/main
     dependencies:
       '@solana/buffer-layout': 4.0.1
       '@solana/web3.js': 1.98.4(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
@@ -16454,11 +16283,7 @@ snapshots:
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
 
-<<<<<<< HEAD
-  '@solana/kit@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@5.0.10))':
-=======
   '@solana/kit@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6))':
->>>>>>> origin/main
     dependencies:
       '@solana/accounts': 2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/addresses': 2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
@@ -16514,11 +16339,7 @@ snapshots:
       - fastestsmallesttextencoderdecoder
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@solana/kit@7.1.1(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
   '@solana/kit@7.1.1(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)':
->>>>>>> origin/main
     dependencies:
       '@solana/accounts': 7.1.1(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/addresses': 7.1.1(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
@@ -16554,11 +16375,7 @@ snapshots:
       - fastestsmallesttextencoderdecoder
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
   '@solana/kit@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)':
->>>>>>> origin/main
     dependencies:
       '@solana/accounts': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/addresses': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
@@ -16578,20 +16395,12 @@ snapshots:
       '@solana/rpc-api': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/rpc-parsed-types': 8.5.0(typescript@7.0.2)
       '@solana/rpc-spec-types': 8.5.0(typescript@7.0.2)
-<<<<<<< HEAD
-      '@solana/rpc-subscriptions': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
       '@solana/rpc-subscriptions': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       '@solana/rpc-types': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/signers': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/subscribable': 8.5.0(typescript@7.0.2)
       '@solana/sysvars': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
-<<<<<<< HEAD
-      '@solana/transaction-confirmation': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
       '@solana/transaction-confirmation': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       '@solana/transaction-introspection': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/transaction-messages': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/transactions': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
@@ -17038,11 +16847,7 @@ snapshots:
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
 
-<<<<<<< HEAD
-  '@solana/rpc-subscriptions-channel-websocket@2.3.0(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@5.0.10))':
-=======
   '@solana/rpc-subscriptions-channel-websocket@2.3.0(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6))':
->>>>>>> origin/main
     dependencies:
       '@solana/errors': 2.3.0(typescript@7.0.2)
       '@solana/functional': 2.3.0(typescript@7.0.2)
@@ -17064,23 +16869,6 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@solana/rpc-subscriptions-channel-websocket@7.1.1(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@solana/errors': 7.1.1(typescript@7.0.2)
-      '@solana/functional': 7.1.1(typescript@7.0.2)
-      '@solana/rpc-subscriptions-spec': 7.1.1(typescript@7.0.2)
-      '@solana/subscribable': 7.1.1(typescript@7.0.2)
-      ws: 8.21.3(bufferutil@4.1.0)(utf-8-validate@5.0.10)
-    optionalDependencies:
-      typescript: 7.0.2
-    transitivePeerDependencies:
-      - bufferutil
-      - utf-8-validate
-
-  '@solana/rpc-subscriptions-channel-websocket@8.5.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-    dependencies:
-=======
   '@solana/rpc-subscriptions-channel-websocket@7.1.1(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
       '@solana/errors': 7.1.1(typescript@7.0.2)
@@ -17096,16 +16884,11 @@ snapshots:
 
   '@solana/rpc-subscriptions-channel-websocket@8.5.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)':
     dependencies:
->>>>>>> origin/main
       '@solana/errors': 8.5.0(typescript@7.0.2)
       '@solana/functional': 8.5.0(typescript@7.0.2)
       '@solana/rpc-subscriptions-spec': 8.5.0(typescript@7.0.2)
       '@solana/subscribable': 8.5.0(typescript@7.0.2)
-<<<<<<< HEAD
-      ws: 8.21.3(bufferutil@4.1.0)(utf-8-validate@5.0.10)
-=======
       ws: 8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6)
->>>>>>> origin/main
     optionalDependencies:
       typescript: 7.0.2
     transitivePeerDependencies:
@@ -17147,11 +16930,7 @@ snapshots:
     optionalDependencies:
       typescript: 7.0.2
 
-<<<<<<< HEAD
-  '@solana/rpc-subscriptions@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@5.0.10))':
-=======
   '@solana/rpc-subscriptions@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6))':
->>>>>>> origin/main
     dependencies:
       '@solana/errors': 2.3.0(typescript@7.0.2)
       '@solana/fast-stable-stringify': 2.3.0(typescript@7.0.2)
@@ -17189,11 +16968,7 @@ snapshots:
       - fastestsmallesttextencoderdecoder
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@solana/rpc-subscriptions@7.1.1(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
   '@solana/rpc-subscriptions@7.1.1(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)':
->>>>>>> origin/main
     dependencies:
       '@solana/errors': 7.1.1(typescript@7.0.2)
       '@solana/fast-stable-stringify': 7.1.1(typescript@7.0.2)
@@ -17213,11 +16988,7 @@ snapshots:
       - fastestsmallesttextencoderdecoder
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@solana/rpc-subscriptions@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
   '@solana/rpc-subscriptions@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)':
->>>>>>> origin/main
     dependencies:
       '@solana/errors': 8.5.0(typescript@7.0.2)
       '@solana/fast-stable-stringify': 8.5.0(typescript@7.0.2)
@@ -17225,11 +16996,7 @@ snapshots:
       '@solana/promises': 8.5.0(typescript@7.0.2)
       '@solana/rpc-spec-types': 8.5.0(typescript@7.0.2)
       '@solana/rpc-subscriptions-api': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
-<<<<<<< HEAD
-      '@solana/rpc-subscriptions-channel-websocket': 8.5.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
       '@solana/rpc-subscriptions-channel-websocket': 8.5.0(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       '@solana/rpc-subscriptions-spec': 8.5.0(typescript@7.0.2)
       '@solana/rpc-transformers': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/rpc-types': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
@@ -17501,11 +17268,7 @@ snapshots:
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
 
-<<<<<<< HEAD
-  '@solana/spl-token-group@0.0.7(@solana/web3.js@1.98.4(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)':
-=======
   '@solana/spl-token-group@0.0.7(@solana/web3.js@1.98.4(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6))(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)':
->>>>>>> origin/main
     dependencies:
       '@solana/codecs': 2.0.0-rc.1(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/web3.js': 1.98.4(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)
@@ -17608,11 +17371,7 @@ snapshots:
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
 
-<<<<<<< HEAD
-  '@solana/transaction-confirmation@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@5.0.10))':
-=======
   '@solana/transaction-confirmation@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(ws@8.21.3(bufferutil@4.1.0)(utf-8-validate@6.0.6))':
->>>>>>> origin/main
     dependencies:
       '@solana/addresses': 2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/codecs-strings': 2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
@@ -17648,11 +17407,7 @@ snapshots:
       - fastestsmallesttextencoderdecoder
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@solana/transaction-confirmation@7.1.1(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
   '@solana/transaction-confirmation@7.1.1(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)':
->>>>>>> origin/main
     dependencies:
       '@solana/addresses': 7.1.1(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/codecs-strings': 7.1.1(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
@@ -17671,11 +17426,7 @@ snapshots:
       - fastestsmallesttextencoderdecoder
       - utf-8-validate
 
-<<<<<<< HEAD
-  '@solana/transaction-confirmation@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)':
-=======
   '@solana/transaction-confirmation@8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)':
->>>>>>> origin/main
     dependencies:
       '@solana/addresses': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/codecs-strings': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
@@ -17683,11 +17434,7 @@ snapshots:
       '@solana/keys': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/promises': 8.5.0(typescript@7.0.2)
       '@solana/rpc': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
-<<<<<<< HEAD
-      '@solana/rpc-subscriptions': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@5.0.10)
-=======
       '@solana/rpc-subscriptions': 8.5.0(bufferutil@4.1.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)(utf-8-validate@6.0.6)
->>>>>>> origin/main
       '@solana/rpc-types': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/transaction-messages': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/transactions': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
@@ -17848,28 +17595,6 @@ snapshots:
       - fastestsmallesttextencoderdecoder
 
   '@solana/transactions@8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)':
-<<<<<<< HEAD
-    dependencies:
-      '@solana/addresses': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
-      '@solana/codecs-core': 8.5.0(typescript@7.0.2)
-      '@solana/codecs-data-structures': 8.5.0(typescript@7.0.2)
-      '@solana/codecs-numbers': 8.5.0(typescript@7.0.2)
-      '@solana/codecs-strings': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
-      '@solana/errors': 8.5.0(typescript@7.0.2)
-      '@solana/functional': 8.5.0(typescript@7.0.2)
-      '@solana/instructions': 8.5.0(typescript@7.0.2)
-      '@solana/keys': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
-      '@solana/nominal-types': 8.5.0(typescript@7.0.2)
-      '@solana/rpc-types': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
-      '@solana/transaction-messages': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
-    optionalDependencies:
-      typescript: 7.0.2
-    transitivePeerDependencies:
-      - fastestsmallesttextencoderdecoder
-
-  '@solana/wallet-adapter-alpha@0.1.14(@solana/web3.js@1.98.4(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10))':
-=======
->>>>>>> origin/main
     dependencies:
       '@solana/addresses': 8.5.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@7.0.2)
       '@solana/codecs-core': 8.5.0(typescript@7.0.2)
@@ -24679,20 +24404,12 @@ snapshots:
       node-addon-api: 5.1.0
       node-gyp-build: 4.8.4
 
-<<<<<<< HEAD
-  seismic-viem@4.0.0(viem@2.55.19(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)(zod@4.5.4)):
-=======
   seismic-viem@4.0.0(viem@2.55.19(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)(zod@4.5.4)):
->>>>>>> origin/main
     dependencies:
       '@noble/ciphers': 1.3.0
       '@noble/curves': 1.9.7
       '@noble/hashes': 1.8.0
-<<<<<<< HEAD
-      viem: 2.55.19(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@5.0.10)(zod@4.5.4)
-=======
       viem: 2.55.19(bufferutil@4.1.0)(typescript@7.0.2)(utf-8-validate@6.0.6)(zod@4.5.4)
->>>>>>> origin/main
 
   semifies@1.0.0: {}
 
@@ -25355,11 +25072,8 @@ snapshots:
 
   undici-types@8.12.3: {}
 
-<<<<<<< HEAD
-=======
   undici@8.14.1: {}
 
->>>>>>> origin/main
   unidragger@3.0.1:
     dependencies:
       ev-emitter: 2.1.2

@@ -756,12 +756,9 @@ function TransferFormContent() {
         setSelectedTransactionId(transactionId);
       setPreparingTransfer(null);
       setActiveTransferTransactionId(transactionId);
-<<<<<<< HEAD
-=======
       // Counted before execute: this quote's salt is used even if the send
       // fails or the wallet prompt is rejected.
       markSendSubmitted();
->>>>>>> origin/main
 
       try {
         // useTransfer.execute handles revoke / approve / transfer sequencing

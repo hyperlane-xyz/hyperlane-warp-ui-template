@@ -191,6 +191,7 @@ function TransferFormContent() {
     maxQuoteError,
     maxQuoteUnavailableReason,
     sourceTokenDecimals,
+    markSendSubmitted,
   } = useQuote({
     values: { ...values, amount: debouncedAmount, recipient: effectiveRecipient },
     sender,
@@ -755,6 +756,12 @@ function TransferFormContent() {
         setSelectedTransactionId(transactionId);
       setPreparingTransfer(null);
       setActiveTransferTransactionId(transactionId);
+<<<<<<< HEAD
+=======
+      // Counted before execute: this quote's salt is used even if the send
+      // fails or the wallet prompt is rejected.
+      markSendSubmitted();
+>>>>>>> origin/main
 
       try {
         // useTransfer.execute handles revoke / approve / transfer sequencing
@@ -822,6 +829,7 @@ function TransferFormContent() {
     updateTransferTransactionStatus,
     setTransferLoading,
     setErrors,
+    markSendSubmitted,
   ]);
 
   // Validation runs on Continue, not on change. Clear stale errors when

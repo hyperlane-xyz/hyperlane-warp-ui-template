@@ -2,7 +2,7 @@ import type { ChainMap, ChainMetadata } from '@hyperlane-xyz/sdk';
 import { ProtocolType } from '@hyperlane-xyz/utils';
 import { PublicKey } from '@solana/web3.js';
 import { encodeFunctionData, erc20Abi } from 'viem';
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test, vi } from 'vitest';
 
 import type { ChainDiscovery, RouteResponse, RouteTx } from '../api/types';
 import type { RegistryWarpRouteMap } from '../warpRoutes/registryWarpRoutes';
@@ -1576,3 +1576,23 @@ function solanaAta(owner: string, mint: string, tokenProgram: string): string {
   );
   return address.toBase58();
 }
+
+describe('local route-security bypass', () => {
+  test.each([
+    ['development', 'true', true],
+    ['development', undefined, false],
+    ['development', 'false', false],
+    ['production', 'true', false],
+    ['test', 'true', false],
+  ])('NODE_ENV=%s, bypass=%s: accepts an untrusted target=%s', (mode, bypass, valid) => {
+    vi.stubEnv('NODE_ENV', mode as string);
+    vi.stubEnv('NEXT_PUBLIC_DISABLE_ROUTE_SECURITY', bypass as string | undefined);
+    try {
+      expect(validateRouteSecurity(universalRouterRoute({ txTo: BAD }), context()).valid).toBe(
+        valid,
+      );
+    } finally {
+      vi.unstubAllEnvs();
+    }
+  });
+});

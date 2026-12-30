@@ -27,6 +27,14 @@ export function validateRouteSecurity(
   route: RouteResponse,
   context: RouteSecurityValidationContext,
 ): RouteSecurityValidationResult {
+  // Explicit local testing escape hatch; never bypass validation in production builds.
+  if (
+    process.env.NODE_ENV === 'development' &&
+    process.env.NEXT_PUBLIC_DISABLE_ROUTE_SECURITY === 'true'
+  ) {
+    return { valid: true };
+  }
+
   const warpRouteValidation = validateWarpRoute(route, context);
   if (!warpRouteValidation.valid) return warpRouteValidation;
 

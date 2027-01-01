@@ -1,6 +1,6 @@
 import { isValidAddress, ProtocolType } from '@hyperlane-xyz/utils';
 import { Modal, XIcon } from '@hyperlane-xyz/widgets';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import { SolidButton } from '../../components/buttons/SolidButton';
 
@@ -21,6 +21,13 @@ export function RecipientAddressModal({
 }: RecipientAddressModalProps) {
   const [address, setAddress] = useState(initialValue);
   const [error, setError] = useState('');
+
+  useEffect(() => {
+    if (isOpen) {
+      setAddress(initialValue);
+      setError('');
+    }
+  }, [isOpen, initialValue]);
 
   const handleSave = () => {
     const trimmedAddress = address.trim();

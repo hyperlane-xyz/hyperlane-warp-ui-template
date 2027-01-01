@@ -957,6 +957,7 @@ function TransferFormContent() {
         bestRoute={displayedBestRoute}
         srcToken={srcToken}
         dstToken={dstToken}
+        recipient={effectiveRecipient}
         approvalStatus={status.phase}
         approval={approval}
       />
@@ -1330,6 +1331,7 @@ function ReviewDetails({
   bestRoute,
   srcToken,
   dstToken,
+  recipient,
   approvalStatus,
   approval,
 }: {
@@ -1337,6 +1339,7 @@ function ReviewDetails({
   bestRoute: AugmentedRoute | undefined;
   srcToken: UiToken | undefined;
   dstToken: UiToken | undefined;
+  recipient: string | undefined;
   approvalStatus: ApprovalPhase;
   approval: AugmentedRoute['raw']['approval'] | null;
 }) {
@@ -1359,6 +1362,7 @@ function ReviewDetails({
               route={bestRoute}
               srcToken={srcToken}
               dstToken={dstToken}
+              recipient={recipient}
               approvalStatus={approvalStatus}
               approval={approval}
             />
@@ -1375,12 +1379,14 @@ function ReviewTransactions({
   route,
   srcToken,
   dstToken,
+  recipient,
   approvalStatus,
   approval,
 }: {
   route: AugmentedRoute;
   srcToken: UiToken | undefined;
   dstToken: UiToken | undefined;
+  recipient: string | undefined;
   approvalStatus: ApprovalPhase;
   approval: AugmentedRoute['raw']['approval'] | null;
 }) {
@@ -1440,6 +1446,12 @@ function ReviewTransactions({
           </h4>
         ))}
         <div className="ml-1.5 mt-1.5 space-y-1.5 border-l border-gray-300 pl-2 text-xs dark:border-primary-300/25">
+          {recipient && (
+            <p className="flex">
+              <span className="min-w-[7.5rem]">Recipient</span>
+              <span>{recipient}</span>
+            </p>
+          )}
           {dstToken?.address && (
             <p className="flex">
               <span className="min-w-[7.5rem]">Output Token</span>

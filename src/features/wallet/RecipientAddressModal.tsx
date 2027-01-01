@@ -1,8 +1,9 @@
-import { isValidAddress, ProtocolType } from '@hyperlane-xyz/utils';
+import { ProtocolType } from '@hyperlane-xyz/utils';
 import { Modal, XIcon } from '@hyperlane-xyz/widgets';
 import { useState } from 'react';
 
 import { SolidButton } from '../../components/buttons/SolidButton';
+import { isValidRecipientAddress } from '../../utils/addresses';
 
 interface RecipientAddressModalProps {
   isOpen: boolean;
@@ -26,7 +27,7 @@ export function RecipientAddressModal({
     const trimmedAddress = address.trim();
     if (!trimmedAddress) return;
 
-    if (!isValidAddress(trimmedAddress, protocol)) {
+    if (!isValidRecipientAddress(trimmedAddress, protocol)) {
       setError('Invalid address');
       return;
     }

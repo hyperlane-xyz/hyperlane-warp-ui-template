@@ -2,13 +2,13 @@ import type { MultiProtocolProvider } from '@hyperlane-xyz/sdk';
 import {
   convertToProtocolAddress,
   isEVMLike,
-  isValidAddress,
   isZeroishAddress,
   normalizeAddressEvm,
   ProtocolType,
 } from '@hyperlane-xyz/utils';
 import { parseUnits } from 'viem';
 
+import { isValidRecipientAddress } from '../../../utils/addresses';
 import { logger } from '../../../utils/logger';
 import { getRouteTxs, isChainRouteTx } from '../../api/routeTx';
 import type { ChainDiscovery } from '../../api/types';
@@ -139,7 +139,7 @@ export function validateRecipient(
     return { recipient: 'Enter a recipient or connect a destination wallet' };
   }
   const dstProtocol = dstChainInfo.protocol as ProtocolType;
-  if (!isValidAddress(recipient, dstProtocol) || isZeroishAddress(recipient)) {
+  if (!isValidRecipientAddress(recipient, dstProtocol) || isZeroishAddress(recipient)) {
     return { recipient: 'Invalid recipient address' };
   }
   if (dstProtocol === ProtocolType.Cosmos || dstProtocol === ProtocolType.CosmosNative) {
